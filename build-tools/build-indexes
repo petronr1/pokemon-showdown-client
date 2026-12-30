@@ -1311,6 +1311,7 @@ process.stdout.write("Building `data/teambuilder-tables.js`... ");
 	// Mods
 	//
 
+	BattleTeambuilderTable['seaglass'] = { overrideTier: BattleTeambuilderTable.overrideTier };
 	for (const mod of CLIENT_MODS) {
 		const modDex = Dex.mod(mod);
 		const modData = modDex.data;
